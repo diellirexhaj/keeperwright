@@ -1,0 +1,58 @@
+# The six pictures in media/, straight from the app.
+size 1600x2000
+fps 60
+do bare 1
+do view side
+do night 0.62
+do from -0.25
+do next
+do slow 1
+do shoot 0.38 0.40 17 22
+frames 5
+do time 78
+do eye -1.12 2.25 0.86 -0.10 0.30 0.50 45
+do snap
+frames 2
+shot media/1-save.png
+size 1920x1080
+do page machine
+do still
+do apart 1
+do eye -1.75 2.3 1.60 -0.02 0.12 0.62 36
+do snap
+frames 3
+shot media/2-apart.png
+do apart 0
+do cut 1
+do night 0.4
+do eye -0.30 -0.25 0.98 -0.625 0.0 0.80 17
+do orbit 0.55
+do snap
+frames 3
+shot media/3-motor.png
+do cut 0
+do orbit 0
+do free
+do bare 0
+zoom 1.28
+do page play
+do next
+do shoot 0.38 0.40 17 22
+frames 5
+do time 96
+do slow 12
+do view shooter
+do snap
+frames 3
+do night 0.45
+shot media/4-app.png
+do page test
+frames 2
+wait
+move 900 650
+frames 3
+shot media/5-where-it-fails.png
+do page build
+do tab 1
+frames 3
+shot media/6-wiring.png

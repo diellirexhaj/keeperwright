@@ -1,0 +1,37 @@
+# Test, training and design, computed while the film runs.
+size 1920x1080
+zoom 1.28
+fps 30
+pointer 1
+do page test
+frames 2
+wait
+move 900 650
+frames 5
+rec {OUT}/learn.mp4
+run 45
+press Let it train
+glide 420 760 20
+run 230
+press Stop and check
+glide 420 760 20
+run 20
+wait
+run 90
+press Design
+run 8
+wait
+run 45
+press NEMA 17 stepper
+glide 640 700 16
+run 6
+wait
+run 60
+press BLDC 6374, 150 KV
+run 20
+press Machine vision, 500 fps
+glide 640 700 16
+run 6
+wait
+run 90
+cut

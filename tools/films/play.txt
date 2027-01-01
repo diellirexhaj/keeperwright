@@ -1,0 +1,36 @@
+# The app itself: a match against the robot.
+size 1920x1080
+zoom 1.28
+fps 30
+pointer 1
+do slow 12
+do from 0.2
+move 900 600
+frames 3
+rec {OUT}/play.mp4
+run 60
+press Take a shot
+do from 0.2
+run 20
+glide 425 330 24
+down 425 330
+run 22
+up 425 330
+run 95
+press Next shot
+do from -0.3
+run 14
+glide 500 400 20
+down 500 400
+run 30
+up 500 400
+run 80
+press Next shot
+do from 0.3
+run 14
+glide 422 440 20
+down 422 440
+run 38
+up 422 440
+run 90
+cut

@@ -1,0 +1,28 @@
+carriage 0.54 kg, turning 0.34 kg, 4.5 m/s, 62 m/s², 40 A, travel 0.370 m, 8.9 J, 861 euro
+6000 unseen shots in 6.0 s: 85.9 % ± 0.9 saved, 97.4 % of the possible ones. Tally { n: 6000, saved: 5154, impossible: 711, late: 131, wrong: 4 }
+   4-6   m/s  n  326  saved  99.4 % ± 1.0  impossible   0.0  late  0.0  wrong  0.6
+   6-8   m/s  n  479  saved  99.6 % ± 0.7  impossible   0.0  late  0.0  wrong  0.4
+   8-10  m/s  n  454  saved 100.0 % ± 0.4  impossible   0.0  late  0.0  wrong  0.0
+  10-12  m/s  n  498  saved 100.0 % ± 0.4  impossible   0.0  late  0.0  wrong  0.0
+  12-14  m/s  n  477  saved 100.0 % ± 0.4  impossible   0.0  late  0.0  wrong  0.0
+  14-16  m/s  n  431  saved 100.0 % ± 0.4  impossible   0.0  late  0.0  wrong  0.0
+  16-18  m/s  n  471  saved  97.7 % ± 1.4  impossible   0.6  late  1.7  wrong  0.0
+  18-20  m/s  n  516  saved  91.9 % ± 2.4  impossible   4.7  late  3.5  wrong  0.0
+  20-22  m/s  n  446  saved  81.2 % ± 3.6  impossible  15.0  late  3.8  wrong  0.0
+  22-24  m/s  n  474  saved  71.9 % ± 4.0  impossible  22.8  late  5.3  wrong  0.0
+  24-26  m/s  n  472  saved  64.6 % ± 4.3  impossible  30.1  late  5.3  wrong  0.0
+  26-28  m/s  n  488  saved  60.0 % ± 4.3  impossible  36.5  late  3.5  wrong  0.0
+  28-30  m/s  n  468  saved  55.1 % ± 4.5  impossible  40.4  late  4.5  wrong  0.0
+place, 10 to 14 m/s, top row first
+   100 100 100 100 100 100 100 100 100
+   100 100 100 100 100 100 100 100 100
+   100 100 100 100 100 100 100 100 100
+   100 100 100 100 100 100 100 100 100
+   100 100 100 100 100 100 100 100 100
+
+save rate in %, motor by camera, 2000 shots each
+NEMA 17 stepper          52.4   61.3   69.6   72.2
+NEMA 23 stepper          44.5   49.5   53.4   54.8
+NEMA 23 servo 180 W      61.1   76.6   90.6   94.1
+BLDC 5065, 270 KV        59.4   72.5   86.5   89.7
+BLDC 6374, 150 KV        61.8   78.2   92.8   95.9

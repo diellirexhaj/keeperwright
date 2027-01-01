@@ -1,0 +1,29 @@
+group,part,what matters,pieces,euro
+Motor,Outrunner motor 5065 270 KV,"8 mm shaft, sensored or with room for an encoder magnet",1,75
+Motor,Motor driver with current control,"24 to 48 V, 40 A peak, brake resistor output, UART",1,130
+Motor,Encoder board with magnet,"absolute, 14 bit or better, on the motor shaft",1,18
+Motor,Brake resistor 2 ohm 50 W,"takes the energy when the carriage brakes",1,8
+Belt,Timing belt HTD 5M 15 mm,"2.6 m open ended, glass fibre cords",1,16
+Belt,Pulley HTD 5M 20 teeth,"8 mm bore, 15 mm wide",2,18
+Belt,Bearings 608 and shoulder screw,"for the wheel on the other side",1,6
+Rail,Guide rail 15 mm with block,"1 m long, one block",1,48
+Rail,Aluminium plates 6 mm,"motor plate, tensioner plate, carriage plate",3,24
+Blocker,Carbon tube 16 x 14 mm,"0.7 m long",2,18
+Blocker,Foam plate and light core,"240 x 560 mm, soft foam 13 mm on a 5 mm core",1,12
+Blocker,Printed clamps and head,"PETG",1,5
+Camera,Global shutter camera OV9281 USB,"640 x 400 at about 200 pictures a second, 80 degree lens",1,60
+Camera,LED bars 5000 K with driver,"flicker free, 2 x 10 W",2,16
+Electronics,Supply 36 V 350 W,"isolated, with cover",1,45
+Electronics,Raspberry Pi Pico 2,"runs the firmware",1,6
+Electronics,USB to UART adapter 3.3 V,"921 600 baud",1,5
+Electronics,Step-down converter 5 V 3 A,"for chip and lamp strip",1,5
+Electronics,"Fuses, terminals, mounting rail, wire","6 mm² for the motor, 0.5 mm² for signals",1,28
+Safety,Emergency stop button,"two contacts that open, twist to release",1,12
+Safety,Safety relay or contactor 48 V DC 40 A,"cuts the motor supply, not the chip",1,38
+Safety,End switches with roller,"contacts that open",2,6
+Safety,Clear cover for belt and pulleys,"polycarbonate 3 mm",1,20
+Frame,Aluminium profile 40 x 40 and 40 x 80,"about 7 m in all, with the camera arm",1,70
+Frame,Corner brackets with screws and nuts,"M6",16,1.25
+Goal,Posts and crossbar,"plastic pipe 36 mm",1,9
+Goal,Net,"mesh 35 mm, 1.7 x 0.6 m around and a roof",1,10
+Goal,Soft foam ball 100 mm,"about 30 g",3,9

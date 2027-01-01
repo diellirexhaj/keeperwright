@@ -1,0 +1,49 @@
+# One hard shot from three sides, then at real speed. 30 pictures a second.
+size 1920x1080
+fps 30
+do bare 1
+do night 0.62
+do from -0.25
+do view side
+do next
+do slow 45
+do say 126 milliseconds.|That is all the time this goalkeeper has.
+do eye -0.62 3.35 0.62 0.02 0.0 0.42 34
+do snap
+rec {OUT}/save.mp4
+run 40
+do shoot 0.38 0.40 17 22
+do eye -1.30 2.05 0.90 0.02 0.40 0.42 40
+run 62
+do say The violet fan is its guess.|Every new picture makes it narrower.
+run 118
+do say Saved.|The blocker was there first.
+do eye -0.60 1.25 0.72 0.20 0.10 0.42 40
+run 45
+do say Again, from the camera's own place.|It sees 200 pictures a second.
+do eye 0 0.265 1.235 0 0.878 0.445 62
+do snap
+do slow 60
+do shoot 0.38 0.40 17 22
+run 235
+do say From behind the net.|
+do eye 0.95 -1.25 0.95 0.12 0.55 0.25 42
+do snap
+do slow 40
+do shoot 0.38 0.40 17 22
+run 160
+do say And now at real speed.|
+do eye -1.42 2.15 1.02 0.02 0.35 0.40 41
+do snap
+do from -0.25
+do next
+do from -0.25
+run 24
+do slow 1
+do shoot 0.38 0.40 17 22
+run 22
+do shoot 0.38 0.40 17 22
+run 40
+do say Keeperwright|A simulation. The real one is not built yet.
+run 60
+cut
