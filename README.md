@@ -8,6 +8,12 @@ You see the whole race in milliseconds, and you can shoot at it yourself.
 
 ![The keeper 78 ms after the kick](media/1-save.png)
 
+## Film
+
+<a href="https://github.com/diellirexhaj/keeperwright/blob/main/media/save.mp4"><img src="media/film.jpg" width="720" alt="An orange goalkeeper machine in a small goal at dusk, marked as an AI-generated clip, with a play button"></a>
+
+Click the picture to play it. The first three seconds are an AI-generated clip and it says so. Everything after that comes from the program.
+
 ## Try it
 
 Download `keeperwright-windows-x64.zip` from the [releases](https://github.com/diellirexhaj/keeperwright/releases), unpack it and start `keeperwright.exe`.
